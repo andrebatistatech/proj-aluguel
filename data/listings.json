@@ -1,5 +1,21 @@
 [
   {
+    "id": "4a29ac001a18",
+    "source": "Viva Real",
+    "title": "",
+    "price": null,
+    "area": null,
+    "bedrooms": null,
+    "bathrooms": null,
+    "neighborhood": null,
+    "url": "https://www.vivareal.com.br/imovel/galpao-deposito-armazem-cruzeiro-bairros-sao-bento-do-sul-com-garagem-2100m2-aluguel-RS29900-id-2804534921/?source=ranking%2Crp",
+    "images": [
+      "https://resizedimgs.vivareal.com/img/vr-listing/70c0bf1ed0a04dc374d14a400c4300aa/galpaodepositoarmazem-para-alugar-2100m-no-cruzeiro-sao-bento-do-sul.webp?action=fit-in&dimension=614x297"
+    ],
+    "scraped_at": "2026-11-29T05:57:44.800605",
+    "is_new": true
+  },
+  {
     "id": "e3dbe8ab5ef3",
     "source": "Chaves na Mão",
     "title": "Casa com 3 quartos para alugar na Rua Jose Roesler, Serra Alta, São Bento do Sul",
