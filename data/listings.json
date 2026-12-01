@@ -1,5 +1,21 @@
 [
   {
+    "id": "86ec1946877c",
+    "source": "ZAP Imóveis",
+    "title": "",
+    "price": null,
+    "area": null,
+    "bedrooms": null,
+    "bathrooms": null,
+    "neighborhood": null,
+    "url": "https://www.zapimoveis.com.br/imovel/aluguel-galpao-deposito-armazem-com-patio-estacionamento-cruzeiro-sao-bento-do-sul-sc-2100m2-id-2804534921/?source=ranking%2Crp",
+    "images": [
+      "https://resizedimgs.zapimoveis.com.br/img/vr-listing/70c0bf1ed0a04dc374d14a400c4300aa/galpao-deposito-armazem-para-alugar-2100m-no-cruzeiro-sao-bento-do-sul.webp?action=fit-in&dimension=614x297"
+    ],
+    "scraped_at": "2026-12-01T01:15:09.770680",
+    "is_new": true
+  },
+  {
     "id": "4a29ac001a18",
     "source": "Viva Real",
     "title": "",
