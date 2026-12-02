@@ -1,5 +1,21 @@
 [
   {
+    "id": "3487bdbb10fd",
+    "source": "Chaves na Mão",
+    "title": "Apartamento com 3 quartos para alugar na Rua Marechal Floriano, 107, Centro, São Bento do Sul",
+    "price": 600,
+    "area": 95,
+    "bedrooms": null,
+    "bathrooms": null,
+    "neighborhood": "Centro",
+    "url": "https://www.chavesnamao.com.br/imovel/apartamento-para-alugar-3-quartos-com-garagem-sc-sao-bento-do-sul-centro-106m2-RS2500/id-45443415/",
+    "images": [
+      "https://www.chavesnamao.com.br/imn/0400x0262/N/75/imoveis/1258465/45443415/sc-sao-bento-do-sul-centro-rua-marechal-floriano-apartamento-para-alugar-3-quartos-6a75265e-1.jpg"
+    ],
+    "scraped_at": "2026-12-02T01:25:47.333150",
+    "is_new": true
+  },
+  {
     "id": "86ec1946877c",
     "source": "ZAP Imóveis",
     "title": "",
