@@ -1,5 +1,37 @@
 [
   {
+    "id": "fb522d81ba0b",
+    "source": "ZAP Imóveis",
+    "title": "Imobiliaria Eternity Creci 18452-J-PE e 11870-J-SC",
+    "price": 2850,
+    "area": 140,
+    "bedrooms": 3,
+    "bathrooms": 2,
+    "neighborhood": null,
+    "url": "https://www.zapimoveis.com.br/imovel/aluguel-apartamento-3-quartos-mobiliado-colonial-sao-bento-do-sul-sc-140m2-id-2925320434/?source=ranking%2Crp",
+    "images": [
+      "https://resizedimgs.zapimoveis.com.br/img/vr-listing/619767dd18356f5800749b6f044840f6/apartamento-com-3-quartos-para-alugar-140m-no-centro-sao-bento-do-sul.webp?action=fit-in&dimension=614x297"
+    ],
+    "scraped_at": "2026-12-03T06:25:03.865681",
+    "is_new": true
+  },
+  {
+    "id": "ab1b8b914d87",
+    "source": "Viva Real",
+    "title": "Imobiliaria Eternity Creci 18452-J-PE e 11870-J-SC",
+    "price": 2850,
+    "area": 140,
+    "bedrooms": 3,
+    "bathrooms": 2,
+    "neighborhood": null,
+    "url": "https://www.vivareal.com.br/imovel/apartamento-3-quartos-colonial-bairros-sao-bento-do-sul-com-garagem-140m2-aluguel-RS2850-id-2925320434/?source=ranking%2Crp",
+    "images": [
+      "https://resizedimgs.vivareal.com/img/vr-listing/619767dd18356f5800749b6f044840f6/apartamento-com-3-quartos-para-alugar-140m-no-centro-sao-bento-do-sul.webp?action=fit-in&dimension=614x297"
+    ],
+    "scraped_at": "2026-12-03T06:25:12.133149",
+    "is_new": true
+  },
+  {
     "id": "3487bdbb10fd",
     "source": "Chaves na Mão",
     "title": "Apartamento com 3 quartos para alugar na Rua Marechal Floriano, 107, Centro, São Bento do Sul",
