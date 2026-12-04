@@ -1,5 +1,21 @@
 [
   {
+    "id": "7dd290c1f6e9",
+    "source": "Viva Real",
+    "title": "R. A. Negócios Imobiliarios",
+    "price": 2700,
+    "area": 158,
+    "bedrooms": 4,
+    "bathrooms": 2,
+    "neighborhood": null,
+    "url": "https://www.vivareal.com.br/imovel/sobrado-4-quartos-cruzeiro-bairros-sao-bento-do-sul-com-garagem-158m2-aluguel-RS2700-id-2925720921/?source=ranking%2Crp",
+    "images": [
+      "https://resizedimgs.vivareal.com/img/vr-listing/835d15fd46ab4dc7822ca3ca6f9f8fbb/sobrado-com-4-quartos-para-alugar-158m-no-cruzeiro-sao-bento-do-sul.webp?action=fit-in&dimension=614x297"
+    ],
+    "scraped_at": "2026-12-04T20:24:29.987959",
+    "is_new": true
+  },
+  {
     "id": "5c472a333fd6",
     "source": "ZAP Imóveis",
     "title": "",
