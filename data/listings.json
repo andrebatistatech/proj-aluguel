@@ -1,5 +1,21 @@
 [
   {
+    "id": "5c472a333fd6",
+    "source": "ZAP Imóveis",
+    "title": "",
+    "price": null,
+    "area": null,
+    "bedrooms": null,
+    "bathrooms": null,
+    "neighborhood": null,
+    "url": "https://www.zapimoveis.com.br/imovel/aluguel-sobrados-4-quartos-com-quintal-cruzeiro-sao-bento-do-sul-sc-158m2-id-2925720921/?source=ranking%2Crp",
+    "images": [
+      "https://resizedimgs.zapimoveis.com.br/img/vr-listing/835d15fd46ab4dc7822ca3ca6f9f8fbb/sobrado-com-4-quartos-para-alugar-158m-no-cruzeiro-sao-bento-do-sul.webp?action=fit-in&dimension=614x297"
+    ],
+    "scraped_at": "2026-12-04T07:34:01.984973",
+    "is_new": true
+  },
+  {
     "id": "fb522d81ba0b",
     "source": "ZAP Imóveis",
     "title": "Imobiliaria Eternity Creci 18452-J-PE e 11870-J-SC",
