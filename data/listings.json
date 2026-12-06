@@ -1,5 +1,21 @@
 [
   {
+    "id": "3faf1dc12a61",
+    "source": "Chaves na Mão",
+    "title": "Apartamento com 1 quarto para alugar na Rua Otto Zschoerper, Centro, São Bento do Sul",
+    "price": 1200,
+    "area": null,
+    "bedrooms": null,
+    "bathrooms": null,
+    "neighborhood": "Centro",
+    "url": "https://www.chavesnamao.com.br/imovel/apartamento-para-alugar-1-quarto-sc-sao-bento-do-sul-centro-RS1200/id-27150192/",
+    "images": [
+      "https://www.chavesnamao.com.br/imn/0400x0262/N/75/imoveis/157648/27150192/sc-sao-bento-do-sul-centro-rua-otto-zschoerper-apartamento-para-alugar-1-quarto-675dfc8a-1.jpg"
+    ],
+    "scraped_at": "2026-12-06T19:57:44.817713",
+    "is_new": true
+  },
+  {
     "id": "6ef2b4e02703",
     "source": "Chaves na Mão",
     "title": "Sala Comercial para Locação em São Bento do Sul, Schramm, 1 banheiro, 1 vaga",
