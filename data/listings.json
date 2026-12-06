@@ -1,5 +1,21 @@
 [
   {
+    "id": "6ef2b4e02703",
+    "source": "Chaves na Mão",
+    "title": "Sala Comercial para Locação em São Bento do Sul, Schramm, 1 banheiro, 1 vaga",
+    "price": 2000,
+    "area": 55,
+    "bedrooms": null,
+    "bathrooms": null,
+    "neighborhood": "Schramm",
+    "url": "https://www.chavesnamao.com.br/imovel/sala-comercial-para-alugar-com-garagem-sc-sao-bento-do-sul-schramm-RS2000/id-49290131/",
+    "images": [
+      "https://www.chavesnamao.com.br/imn/0400x0262/N/75/imoveis/130233/49290131/sc-sao-bento-do-sul-schramm-rua-rosina-diener-zipperer-conj-comercial-sala-para-alugar-6b09f621-1.jpg"
+    ],
+    "scraped_at": "2026-12-06T06:08:52.562485",
+    "is_new": true
+  },
+  {
     "id": "7dd290c1f6e9",
     "source": "Viva Real",
     "title": "R. A. Negócios Imobiliarios",
