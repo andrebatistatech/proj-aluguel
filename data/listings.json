@@ -1,5 +1,21 @@
 [
   {
+    "id": "afcf33e7f471",
+    "source": "ZAP Imóveis",
+    "title": "",
+    "price": null,
+    "area": null,
+    "bedrooms": null,
+    "bathrooms": null,
+    "neighborhood": null,
+    "url": "https://www.zapimoveis.com.br/imovel/aluguel-apartamento-2-quartos-com-churrasqueira-cruzeiro-sao-bento-do-sul-sc-104m2-id-2908293513/?source=ranking%2Crp",
+    "images": [
+      "https://resizedimgs.zapimoveis.com.br/img/vr-listing/371ea33142d85e3b27f4e099613ebb3c/apartamento-com-2-quartos-para-alugar-104m-no-cruzeiro-sao-bento-do-sul.webp?action=fit-in&dimension=614x297"
+    ],
+    "scraped_at": "2026-12-09T20:11:06.153842",
+    "is_new": true
+  },
+  {
     "id": "3faf1dc12a61",
     "source": "Chaves na Mão",
     "title": "Apartamento com 1 quarto para alugar na Rua Otto Zschoerper, Centro, São Bento do Sul",
