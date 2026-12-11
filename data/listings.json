@@ -1,5 +1,37 @@
 [
   {
+    "id": "3ccb36c0e5ad",
+    "source": "ZAP Imóveis",
+    "title": "",
+    "price": null,
+    "area": null,
+    "bedrooms": null,
+    "bathrooms": null,
+    "neighborhood": null,
+    "url": "https://www.zapimoveis.com.br/imovel/aluguel-casa-4-quartos-mobiliado-centro-sao-bento-do-sul-sc-505m2-id-2921075371/?source=ranking%2Crp",
+    "images": [
+      "https://resizedimgs.zapimoveis.com.br/img/vr-listing/bf60e1d9df006f31ff01a3b2baa3850a/casa-com-4-quartos-para-alugar-505m-no-centro-sao-bento-do-sul.webp?action=fit-in&dimension=614x297"
+    ],
+    "scraped_at": "2026-12-11T08:57:06.417171",
+    "is_new": true
+  },
+  {
+    "id": "531f5ab1b696",
+    "source": "Viva Real",
+    "title": "",
+    "price": null,
+    "area": null,
+    "bedrooms": null,
+    "bathrooms": null,
+    "neighborhood": null,
+    "url": "https://www.vivareal.com.br/imovel/casa-4-quartos-centro-bairros-sao-bento-do-sul-com-garagem-505m2-aluguel-RS6000-id-2921075371/?source=ranking%2Crp",
+    "images": [
+      "https://resizedimgs.vivareal.com/img/vr-listing/bf60e1d9df006f31ff01a3b2baa3850a/casa-com-4-quartos-para-alugar-505m-no-centro-sao-bento-do-sul.webp?action=fit-in&dimension=614x297"
+    ],
+    "scraped_at": "2026-12-11T08:57:14.494507",
+    "is_new": true
+  },
+  {
     "id": "afcf33e7f471",
     "source": "ZAP Imóveis",
     "title": "",
