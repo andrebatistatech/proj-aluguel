@@ -1,5 +1,21 @@
 [
   {
+    "id": "f11f460aa3e4",
+    "source": "Chaves na Mão",
+    "title": "Casa para Locação em São Bento do Sul, Serra Alta, 2 dormitórios, 1 banheiro, 1 vaga",
+    "price": 1350,
+    "area": 70,
+    "bedrooms": null,
+    "bathrooms": null,
+    "neighborhood": "Serra Alta",
+    "url": "https://www.chavesnamao.com.br/imovel/casa-para-alugar-2-quartos-com-garagem-sc-sao-bento-do-sul-serra-alta-70m2-RS1350/id-34281664/",
+    "images": [
+      "https://www.chavesnamao.com.br/imn/0400x0262/N/75/imoveis/130233/34281664/sc-sao-bento-do-sul-serra-alta-rua-emilio-tureck-casa-sobrado-para-alugar-2-quartos-68b2ec11-1.jpg"
+    ],
+    "scraped_at": "2026-12-12T21:42:18.240068",
+    "is_new": true
+  },
+  {
     "id": "3ccb36c0e5ad",
     "source": "ZAP Imóveis",
     "title": "",
