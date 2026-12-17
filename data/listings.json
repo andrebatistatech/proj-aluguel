@@ -1,5 +1,21 @@
 [
   {
+    "id": "c8cad4f61dbb",
+    "source": "Chaves na Mão",
+    "title": "Casa com 3 quartos para alugar na Rua Jose Roesler, Serra Alta, São Bento do Sul",
+    "price": 1300,
+    "area": null,
+    "bedrooms": null,
+    "bathrooms": null,
+    "neighborhood": "Serra Alta",
+    "url": "https://www.chavesnamao.com.br/imovel/casa-para-alugar-3-quartos-com-garagem-sc-sao-bento-do-sul-serra-alta-RS1300/id-44899909/",
+    "images": [
+      "https://www.chavesnamao.com.br/imn/0400x0262/N/75/imoveis/157648/44899909/sc-sao-bento-do-sul-serra-alta-rua-jose-roesler-casa-sobrado-para-alugar-3-quartos-6a5f8d05-1.jpg"
+    ],
+    "scraped_at": "2026-12-17T04:54:03.576885",
+    "is_new": true
+  },
+  {
     "id": "58d862d0a34c",
     "source": "Chaves na Mão",
     "title": "Casa para Locação em São Bento do Sul, Serra Alta, 2 dormitórios, 1 banheiro, 1 vaga",
