@@ -1,5 +1,21 @@
 [
   {
+    "id": "160284a7ea00",
+    "source": "Viva Real",
+    "title": "Imobiliaria Eternity Creci 18452-J-PE e 11870-J-SC",
+    "price": 2600,
+    "area": 107,
+    "bedrooms": 2,
+    "bathrooms": 2,
+    "neighborhood": null,
+    "url": "https://www.vivareal.com.br/imovel/apartamento-2-quartos-centro-bairros-sao-bento-do-sul-com-garagem-107m2-aluguel-RS2600-id-2929445418/?source=ranking%2Crp",
+    "images": [
+      "https://resizedimgs.vivareal.com/img/vr-listing/43194ae3-7483-4538-9c6a-9b0494c6ac30/apartamento-com-2-quartos-para-alugar-107m-no-centro-sao-bento-do-sul.webp?action=fit-in&dimension=614x297"
+    ],
+    "scraped_at": "2026-12-30T05:15:09.026593",
+    "is_new": true
+  },
+  {
     "id": "c8cad4f61dbb",
     "source": "Chaves na Mão",
     "title": "Casa com 3 quartos para alugar na Rua Jose Roesler, Serra Alta, São Bento do Sul",
