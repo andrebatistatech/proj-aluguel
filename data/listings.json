@@ -1,5 +1,21 @@
 [
   {
+    "id": "d2624feb2761",
+    "source": "ZAP Imóveis",
+    "title": "Imobiliaria Eternity Creci 18452-J-PE e 11870-J-SC",
+    "price": 2600,
+    "area": 107,
+    "bedrooms": 2,
+    "bathrooms": 2,
+    "neighborhood": null,
+    "url": "https://www.zapimoveis.com.br/imovel/aluguel-apartamento-2-quartos-mobiliado-centro-sao-bento-do-sul-sc-107m2-id-2929445418/?source=ranking%2Crp",
+    "images": [
+      "https://resizedimgs.zapimoveis.com.br/img/vr-listing/43194ae3-7483-4538-9c6a-9b0494c6ac30/apartamento-com-2-quartos-para-alugar-107m-no-centro-sao-bento-do-sul.webp?action=fit-in&dimension=614x297"
+    ],
+    "scraped_at": "2026-12-31T05:18:11.691937",
+    "is_new": true
+  },
+  {
     "id": "160284a7ea00",
     "source": "Viva Real",
     "title": "Imobiliaria Eternity Creci 18452-J-PE e 11870-J-SC",
